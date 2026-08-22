@@ -6,6 +6,12 @@ An interactive Power BI dashboard built to analyze Superstore sales performance 
 
 This project transforms Superstore sales data into an interactive business intelligence dashboard using Microsoft Power BI.
 
+📸 Dashboard Preview
+
+<img width="1167" height="662" alt="Screenshot 2026-08-23 014713" src="https://github.com/user-attachments/assets/3ea350ca-d480-46d6-b830-e3888c825ad7" />
+<img width="1132" height="654" alt="Screenshot 2026-08-23 014521" src="https://github.com/user-attachments/assets/c6024dec-d412-4649-b2f4-03f24ef555e7" />
+
+
 The dashboard helps identify:
 
 Sales trends over time
